@@ -1,0 +1,12 @@
+funktion showFact() {
+    const facts = [
+"аніме почали малювати ще у 1917році.",
+"Naruto спочатку мав бути короткою історією але став меге популярним.",
+"OnePiece це найдовше аніме з понад 1000 серіями.",
+"у Японії навідь є музеї аніме."
+];
+const random=Match.floor(Match.random()
+* facts.length);
+
+document.getElementById("fact").innerText=facts[random];
+}

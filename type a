@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"content="width=device-width ,initial-skale=1 .0">
+        <title>аніме</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>аніме</h1>
+            <h2>про аніме</h2>
+        </header>
+
+        <main>
+            <selektion>
+                <h2>що таке аніме</h2>
+                <p>аніме це японська анімаціяяка має унікальний 
+                    стиль молюнку та глибокі сюжети воно буває різних 
+                    жанріввід пригод і бойовиків до романтики і фентезі</p>
+            </selektion>
+
+            <selektion>
+                <h2>популярні аніме</h2>
+                <ul>
+                    <li>Naruto</li>
+                    <li>One Piese</li>
+                    <li>Attack of Titan</li>
+                    <li>Demon Slayer</li>
+                </ul>
+            </selektion>
+
+            <selektion>
+                <h2>галерея</h2>
+                <img srk="https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpk" alt="Naruto" width="200">
+                <img srk="https://upload.wikimedia.org/wikipedia/en/6/65/OnePieseVol61Cover.jpg" alt="One Piese" width="200"
+            </selektion>
+
+            <selektion>
+                <h2>факт</h2>
+                <button onclick="schowFact()">показати</button>
+                <p id="fact"></p>
+            </selektion>
+        </main>
+        <footer>
+            <p>сайт створено 2025р</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
